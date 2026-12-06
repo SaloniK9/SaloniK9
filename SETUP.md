@@ -1,0 +1,10 @@
+# Install the new profile
+
+1. Extract the ZIP. Copy README.md, assets/, scripts/, and .github/ into the root of your existing public `SaloniK9/SaloniK9` repository (not into a new subfolder). The `.github` directory is hidden in macOS Finder; press Command+Shift+. to show it, or use Git/VS Code. Do not delete existing unrelated files.
+2. Commit and push to the repository's default branch. The initial cards show the provided screenshot's dated contribution snapshot and verified public repository count; the language card names languages visible in pinned projects. These are not live yet.
+3. Open the repository's Actions tab, select **Refresh profile graphics**, choose **Run workflow**, and run it on the default branch. If Actions are disabled, enable them. If the commit step is denied, check Settings > Actions > General for workflow permissions and branch protection; the workflow requests `contents: write` itself.
+4. After success, the three local statistics cards and calendar automatically refresh daily, with no personal access token or third-party statistics provider. Stats and streaks use GitHub's past-year contribution calendar; the language chart uses bytes in public, owned, non-fork repositories (excluding the profile repository). This may differ from lifetime streaks and GitHub's native language display. Scheduled runs can be delayed or disabled by GitHub after inactivity; use Run workflow to refresh manually.
+
+The animated hero/footer, typing text and technology/social badges use external image services (capsule-render, readme-typing-svg, Shields.io). All custom cards are local SVG files. GitHub does not run custom JavaScript in profile READMEs; interaction is native links and details disclosure. No installation is needed for visitors. The workflow uses GitHub's default token and does not need any extra secrets.
+
+The design uses original custom SVG artwork. Inspiration: beydemirfurkan/awesome-github-profile, abhisheknaiidu/awesome-github-profile-readme, ryanpolasky/ryme.md. Header/footer: kyechan99/capsule-render; typing: DenverCoder1/readme-typing-svg; badges: badges/shields.
